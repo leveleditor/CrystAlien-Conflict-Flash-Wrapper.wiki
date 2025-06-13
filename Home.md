@@ -1,1 +1,1 @@
-Welcome to the CrystAlien-Conflict-Flash-Wrapper wiki!
+Refer to [[How to build the wrapper|How-to-build-the-wrapper]]
